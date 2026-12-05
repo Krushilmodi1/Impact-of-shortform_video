@@ -59,3 +59,8 @@ Impact-of-shortform_video/
 
 - **Correlation vs. Causation**: Because the survey captures cross-sectional self-reported responses at a single point in time, strong inverse correlations do not prove direct cause and effect. Confounding variables (academic workload, stress, or existing study habits) may influence both viewing time and GPA.
 - **Privacy Note**: The interactive web explorer publishes only aggregated subgroup statistics (`n >= 30`) and does not expose individual respondent records.
+
+## License
+
+- **Original Source Code**: Krushil Modi's original analysis code (`impact_of_shortform_video.ipynb`) is licensed under the **MIT License** ([LICENSE](./LICENSE)).
+- **Datasets & Third-Party Materials**: The survey dataset (`student_data_with_gpa_FIXED (4).csv`) and third-party libraries or referenced materials are **excluded** from the MIT code license and are not automatically relicensed under MIT.
