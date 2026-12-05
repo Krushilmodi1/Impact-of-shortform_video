@@ -1,0 +1,208 @@
+Age,Gender,Current level of study,Current living arrangement,Average daily screen time (all devices),Average daily time spent on short-form videos .,I spend more time than I intend daily watching short-form videos.,I check short?form video applications frequently throughout the day.,I often continue watching short?form videos longer than I initially intended.,I feel a strong urge to open short?form video apps when I am idle or bored.,I find it difficult to maintain focus on academic tasks for extended periods.,I frequently switch between tasks while studying.,I find it difficult to resume academic work after watching short-form videos.,I watch short-form videos while doing assignments or taking notes.,My mind often wanders during lectures or self?study sessions.,I am able to focus on academic tasks for long periods without distraction.,Watching multiple short?form videos in succession makes me feel mentally exhausted,Fast?paced short videos make it harder for me to concentrate on slower academic material.,I feel mentally overloaded after watching short-form videos.,Short?form video usage reduces the amount of time I spend on focused studying.,I postpone academic tasks due to short?form video consumption.,My academic productivity decreases as a result of frequent short-form video usage.,I watch short-form videos late at night before going to sleep on most days.,I get sufficient sleep on most nights.,I am able to control my short-form video usage when I need to focus.,Field of Study,GPA
+21-23 years,Male,Undergraduate (UG),Home with family,4Â6 hours,Less than 30 minutes,4,3,4,3,1,2,5,4,3,4,4,5,4,3,4,3,3,4,3,Medical / Healthcare,6.0
+21-23 years,Male,Undergraduate (UG),Home with family,More than 6 hours,1Â2 hours,5,5,5,5,1,2,2,1,2,3,3,3,1,3,2,2,5,5,4,Science / Technology,7.04
+21-23 years,Male,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,3,3,3,3,3,3,3,3,3,3,4,4,4,5,5,5,3,3,3,Commerce / Management,6.06
+21-23 years,Female,Postgraduate (PG),Home with family,2Â4 hours,30Â60 minutes,2,2,1,1,3,4,5,5,4,3,3,3,2,4,4,4,1,5,3,Science / Technology,7.71
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,Less than 30 minutes,1,1,1,3,2,2,1,3,3,3,3,1,2,3,4,3,2,1,2,Science / Technology,7.01
+21-23 years,Male,Undergraduate (UG),Home with family,More than 6 hours,30Â60 minutes,4,3,2,4,2,3,4,1,2,4,2,3,3,4,4,2,5,5,4,Science / Technology,7.01
+21-23 years,Female,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,3,3,2,2,3,3,3,3,3,3,3,2,3,3,3,3,3,3,3,Commerce / Management,7.73
+21-23 years,Male,Undergraduate (UG),Home with family,More than 6 hours,1Â2 hours,3,5,1,5,3,1,3,1,3,5,1,1,2,2,1,2,5,1,4,Science / Technology,8.51
+21-23 years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,1Â2 hours,5,5,5,5,4,5,4,4,3,3,4,4,4,3,4,5,5,2,3,Science / Technology,5.61
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,4,3,4,4,3,2,3,1,3,3,4,3,4,3,2,4,5,4,3,Science / Technology,7.32
+21-23 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,2,2,2,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,Science / Technology,8.01
+21-23 years,Female,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,30Â60 minutes,3,4,4,5,3,2,2,1,2,2,3,2,2,2,3,2,4,3,2,Science / Technology,6.91
+21-23 years,Male,Undergraduate (UG),Home with family,More than 6 hours,More than 2 hours,5,5,5,5,5,5,5,5,5,1,3,5,5,5,5,5,5,1,1,Science / Technology,5.9
+21-23 years,Female,Postgraduate (PG),Home with family,2Â4 hours,30Â60 minutes,3,2,1,3,3,4,2,2,3,3,3,3,4,3,2,2,4,3,5,Science / Technology,6.33
+18-20 years,Female,Undergraduate (UG),Home with family,4Â6 hours,Less than 30 minutes,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Science / Technology,7.51
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,Less than 30 minutes,4,5,5,5,2,4,4,4,3,4,4,4,4,4,4,4,5,4,4,Science / Technology,5.58
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,Less than 30 minutes,1,1,1,1,1,1,2,2,1,2,5,5,4,5,3,5,3,2,3,Commerce / Management,6.69
+21-23 years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,Less than 30 minutes,3,4,3,3,2,5,2,4,3,3,4,4,4,4,3,3,4,3,2,Science / Technology,5.93
+18-20 years,Male,Postgraduate (PG),Home with family,2Â4 hours,30Â60 minutes,4,3,3,5,4,1,2,1,2,3,4,5,3,4,2,2,2,3,5,Science / Technology,6.74
+21-23 years,Female,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,30Â60 minutes,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,Science / Technology,5.24
+18-20 years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,More than 2 hours,3,3,4,4,3,3,3,3,3,3,3,3,3,3,4,3,2,3,3,Science / Technology,7.69
+21-23 years,Male,Postgraduate (PG),Home with family,2Â4 hours,Less than 30 minutes,2,3,5,3,3,3,3,4,3,1,1,3,2,2,4,4,3,3,3,Commerce / Management,7.01
+21-23 years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,30Â60 minutes,5,4,4,3,5,5,5,5,5,3,5,5,5,4,3,4,4,1,3,Science / Technology,5.83
+24+ years,Male,Postgraduate (PG),Home with family,2Â4 hours,Less than 30 minutes,3,3,3,3,3,5,5,3,3,3,5,3,3,3,1,2,3,1,4,Science / Technology,6.53
+21-23 years,Female,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,30Â60 minutes,2,1,2,1,4,2,2,4,3,1,4,2,2,2,3,2,1,1,3,Medical / Healthcare,6.88
+18-20 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,30Â60 minutes,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Medical / Healthcare,7.14
+21-23 years,Female,Postgraduate (PG),Home with family,Less than 2 hours,30Â60 minutes,2,1,2,1,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,Commerce / Management,7.74
+21-23 years,Male,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,3,4,4,3,4,4,4,1,2,4,2,2,2,4,1,4,5,4,4,Science / Technology,7.25
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,More than 2 hours,4,4,5,4,4,4,4,5,5,3,2,4,3,4,2,2,4,5,5,Medical / Healthcare,5.56
+24+ years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,30Â60 minutes,4,2,4,4,3,3,4,1,3,4,4,4,4,4,3,4,3,2,2,Science / Technology,5.68
+21-23 years,Female,Postgraduate (PG),Home with family,More than 6 hours,1Â2 hours,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Science / Technology,6.86
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,2,2,1,3,2,2,2,5,4,1,2,1,2,3,1,4,2,1,2,Science / Technology,7.84
+21-23 years,Female,Postgraduate (PG),Home with family,2Â4 hours,Less than 30 minutes,1,1,1,1,3,5,3,3,5,2,4,3,3,3,3,3,2,5,5,Commerce / Management,7.09
+21-23 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,2,2,1,3,2,1,1,3,1,4,2,1,3,1,2,3,4,2,1,Science / Technology,7.78
+21-23 years,Female,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,2,2,3,1,2,3,1,1,2,4,3,2,3,2,2,1,3,5,5,Commerce / Management,8.53
+21-23 years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,1Â2 hours,4,5,4,5,4,4,4,4,4,2,4,4,3,4,4,4,3,5,2,Science / Technology,5.31
+21-23 years,Male,Postgraduate (PG),Home with family,4Â6 hours,1Â2 hours,4,4,5,5,3,2,1,1,2,3,2,2,1,4,3,4,5,3,5,Science / Technology,7.18
+18-20 years,Male,Undergraduate (UG),Home with family,4Â6 hours,More than 2 hours,3,4,4,5,3,4,3,3,4,4,5,5,5,5,5,5,5,5,5,Science / Technology,5.02
+18-20 years,Male,Postgraduate (PG),Home with family,2Â4 hours,Less than 30 minutes,5,3,5,4,4,2,2,1,3,5,5,5,4,4,1,5,4,3,4,Science / Technology,5.27
+21-23 years,Male,Postgraduate (PG),Home with family,4Â6 hours,More than 2 hours,4,4,4,4,4,1,1,1,1,5,3,3,1,4,1,1,5,4,4,Science / Technology,8.28
+21-23 years,Female,Postgraduate (PG),Home with family,4Â6 hours,Less than 30 minutes,2,1,2,1,4,4,1,1,1,1,5,4,4,1,1,4,5,5,5,Science / Technology,7.4
+21-23 years,Male,Postgraduate (PG),Home with family,2Â4 hours,1Â2 hours,3,3,4,5,1,2,1,1,1,5,2,1,1,1,2,2,3,5,5,Science / Technology,8.27
+21-23 years,Male,Undergraduate (UG),Home with family,More than 6 hours,More than 2 hours,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,Commerce / Management,5.75
+21-23 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,Commerce / Management,8.08
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,Less than 30 minutes,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Medical / Healthcare,7.61
+24+ years,Male,Undergraduate (UG),Home with family,More than 6 hours,More than 2 hours,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,Commerce / Management,5.51
+24+ years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,1,1,1,1,1,2,1,2,2,2,1,1,1,1,1,2,1,1,1,Commerce / Management,8.02
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,30Â60 minutes,2,3,3,3,3,1,1,2,4,3,3,4,3,4,2,4,4,3,3,Medical / Healthcare,7.52
+24+ years,Male,Undergraduate (UG),Home with family,2Â4 hours,1Â2 hours,3,3,3,3,5,3,2,3,2,3,5,3,2,2,3,2,5,3,3,Commerce / Management,7.24
+18-20 years,Female,Undergraduate (UG),Home with family,4Â6 hours,30Â60 minutes,3,3,3,3,5,5,3,3,3,3,3,3,3,2,2,2,2,2,2,Commerce / Management,6.39
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,30Â60 minutes,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Commerce / Management,8.33
+21-23 years,Female,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,30Â60 minutes,4,4,4,4,3,3,3,3,2,4,4,2,4,3,2,3,2,4,4,Science / Technology,6.95
+21-23 years,Female,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,1,1,1,1,1,1,1,1,1,5,4,1,4,1,1,1,1,4,4,Arts / Design & Humanities,7.93
+18-20 years,Female,Undergraduate (UG),Home with family,4Â6 hours,Less than 30 minutes,3,2,2,2,3,3,3,3,3,3,3,3,3,3,4,4,3,4,4,Commerce / Management,7.34
+21-23 years,Female,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,30Â60 minutes,2,3,4,2,3,2,2,2,3,3,3,3,3,3,3,3,3,3,3,Medical / Healthcare,7.51
+18-20 years,Female,Undergraduate (UG),Home with family,Less than 2 hours,1Â2 hours,3,4,4,2,4,2,2,2,2,4,1,2,2,1,2,1,1,4,3,Commerce / Management,8.57
+21-23 years,Male,Postgraduate (PG),Home with family,4Â6 hours,30Â60 minutes,4,3,4,3,5,5,4,4,3,3,4,4,5,4,4,4,3,3,2,Science / Technology,5.46
+18-20 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,3,2,3,3,1,2,3,2,4,4,2,2,2,2,2,3,2,4,3,Commerce / Management,6.98
+21-23 years,Female,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,3,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Medical / Healthcare,8.33
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,More than 2 hours,3,3,4,3,3,3,3,2,3,3,3,3,2,3,3,3,3,3,3,Medical / Healthcare,7.49
+Masked (k<3),Masked (k<3),Masked (k<3),Masked (k<3),Less than 2 hours,30Â60 minutes,3,3,3,3,2,1,1,1,1,5,1,1,1,1,1,1,2,5,5,Masked (k<3),8.01
+21-23 years,Female,Postgraduate (PG),Home with family,2Â4 hours,More than 2 hours,5,5,4,4,3,4,4,2,1,3,5,4,4,4,4,4,3,4,3,Arts / Design & Humanities,5.73
+21-23 years,Female,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,1Â2 hours,3,3,4,3,4,3,3,4,3,2,2,4,2,2,4,4,2,4,4,Science / Technology,6.66
+21-23 years,Male,Postgraduate (PG),Home with family,More than 6 hours,1Â2 hours,4,4,5,3,3,4,4,5,4,3,5,4,4,4,3,2,5,3,4,Science / Technology,5.32
+21-23 years,Male,Postgraduate (PG),Home with family,Less than 2 hours,1Â2 hours,3,3,4,5,2,4,2,4,4,2,2,2,2,4,2,1,3,4,5,Commerce / Management,7.43
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,4,4,4,1,2,2,2,2,3,4,4,2,3,3,2,4,2,4,4,Commerce / Management,7.64
+21-23 years,Male,Postgraduate (PG),Home with family,2Â4 hours,1Â2 hours,4,4,5,4,4,2,4,2,2,4,5,5,5,4,4,3,4,3,5,Science / Technology,5.77
+21-23 years,Male,Undergraduate (UG),Home with family,4Â6 hours,Less than 30 minutes,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Science / Technology,8.6
+24+ years,Male,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,3,3,3,3,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,Science / Technology,5.94
+21-23 years,Male,Postgraduate (PG),Home with family,4Â6 hours,More than 2 hours,5,5,5,5,5,5,5,3,5,2,5,5,5,5,1,2,1,1,5,Science / Technology,5.54
+21-23 years,Female,Postgraduate (PG),Home with family,2Â4 hours,Less than 30 minutes,1,1,2,2,1,1,4,1,1,1,2,1,3,4,1,3,1,4,5,Science / Technology,8.34
+21-23 years,Male,Postgraduate (PG),Home with family,2Â4 hours,1Â2 hours,3,1,2,3,2,3,2,4,4,4,2,2,2,3,1,1,5,3,5,Science / Technology,8.82
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,1Â2 hours,4,4,4,5,3,3,3,1,2,3,2,2,1,3,4,4,4,3,4,Science / Technology,7.09
+18-20 years,Female,Undergraduate (UG),Home with family,4Â6 hours,Less than 30 minutes,3,3,3,4,3,4,4,5,5,1,4,4,4,2,4,3,4,2,2,Science / Technology,6.43
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,2,2,2,3,2,3,1,4,2,1,2,1,3,4,1,4,1,2,3,Science / Technology,6.05
+21-23 years,Male,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,2,3,3,2,1,2,2,2,1,1,1,1,1,2,2,2,2,1,2,Science / Technology,8.53
+Masked (k<3),Masked (k<3),Masked (k<3),Masked (k<3),2Â4 hours,Less than 30 minutes,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Masked (k<3),8.23
+24+ years,Male,Undergraduate (UG),Home with family,More than 6 hours,Less than 30 minutes,5,1,3,1,5,1,4,2,4,5,2,3,5,5,3,5,3,3,3,Science / Technology,6.98
+18-20 years,Male,Postgraduate (PG),Home with family,2Â4 hours,30Â60 minutes,3,3,3,4,5,5,5,5,4,3,5,5,5,5,5,5,4,4,2,Science / Technology,5.84
+21-23 years,Female,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,More than 2 hours,5,3,3,5,2,3,2,4,3,5,3,2,3,4,3,2,5,3,5,Arts / Design & Humanities,6.3
+21-23 years,Male,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,3,4,4,1,3,4,3,5,3,4,5,5,1,4,3,3,1,1,4,Science / Technology,7.01
+18-20 years,Male,Postgraduate (PG),Home with family,4Â6 hours,Less than 30 minutes,5,2,5,4,1,5,1,5,4,3,5,4,5,5,1,5,1,4,5,Science / Technology,5.94
+21-23 years,Male,Undergraduate (UG),Home with family,More than 6 hours,More than 2 hours,4,3,3,4,4,5,5,4,5,5,3,1,2,3,3,2,2,4,2,Science / Technology,7.69
+21-23 years,Female,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),Less than 2 hours,Less than 30 minutes,2,2,3,4,4,4,5,2,4,1,3,5,4,2,1,2,4,1,5,Science / Technology,6.89
+18-20 years,Male,Postgraduate (PG),Home with family,2Â4 hours,Less than 30 minutes,2,1,1,2,5,2,2,1,5,2,1,1,1,3,1,1,1,5,5,Science / Technology,7.88
+24+ years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,1Â2 hours,4,2,4,4,4,4,4,3,2,4,4,4,4,4,3,3,3,4,4,Science / Technology,5.6
+21-23 years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,1Â2 hours,5,5,5,5,5,5,5,5,5,1,5,5,5,5,5,5,5,1,1,Commerce / Management,6.17
+21-23 years,Male,Undergraduate (UG),Home with family,More than 6 hours,Less than 30 minutes,1,1,1,1,1,1,1,1,2,4,4,2,4,2,1,2,1,4,1,Science / Technology,8.33
+18-20 years,Male,Undergraduate (UG),Home with family,More than 6 hours,1Â2 hours,2,1,2,2,3,5,3,1,5,1,1,2,1,1,1,1,1,1,5,Science / Technology,7.99
+21-23 years,Female,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,30Â60 minutes,2,2,1,2,3,2,2,1,1,4,2,2,2,2,1,2,3,4,4,Medical / Healthcare,8.41
+21-23 years,Male,Undergraduate (UG),Home with family,More than 6 hours,1Â2 hours,3,2,3,2,3,4,2,1,1,4,3,2,1,4,5,3,5,4,5,Science / Technology,7.14
+21-23 years,Female,Postgraduate (PG),Home with family,2Â4 hours,Less than 30 minutes,1,1,1,2,2,1,2,2,1,2,1,1,1,2,2,1,1,2,1,Commerce / Management,8.59
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),Less than 2 hours,1Â2 hours,1,2,2,3,2,5,1,3,4,2,2,2,2,3,2,2,1,3,3,Science / Technology,6.82
+21-23 years,Female,Postgraduate (PG),Home with family,2Â4 hours,30Â60 minutes,3,3,3,4,4,4,3,3,3,2,3,3,4,4,4,4,4,2,3,Science / Technology,5.67
+18-20 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,More than 2 hours,4,3,4,4,4,4,4,4,4,3,4,4,2,4,3,4,4,4,4,Medical / Healthcare,5.64
+18-20 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,More than 2 hours,5,5,5,3,3,4,5,3,4,3,5,4,3,4,2,5,4,4,4,Medical / Healthcare,5.21
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,30Â60 minutes,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Medical / Healthcare,8.32
+18-20 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,More than 2 hours,2,5,3,5,3,4,4,4,4,3,3,3,3,5,5,5,4,5,2,Medical / Healthcare,5.9
+18-20 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,30Â60 minutes,1,2,4,3,2,1,4,3,2,2,1,2,3,3,2,1,2,1,3,Science / Technology,7.1
+18-20 years,Male,Undergraduate (UG),Home with family,More than 6 hours,Less than 30 minutes,5,1,5,5,5,5,5,1,5,5,5,5,5,5,4,5,1,4,5,Science / Technology,5.71
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,Less than 30 minutes,5,4,4,5,4,2,2,2,4,4,4,4,2,4,2,2,2,4,5,Science / Technology,6.53
+18-20 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,1Â2 hours,2,5,5,3,4,4,3,1,1,1,2,1,1,1,2,3,4,4,3,Medical / Healthcare,6.93
+21-23 years,Female,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,3,4,3,3,1,1,4,1,1,1,3,3,3,3,3,3,3,3,1,Medical / Healthcare,6.96
+21-23 years,Male,Postgraduate (PG),Home with family,More than 6 hours,More than 2 hours,3,2,2,1,3,3,3,2,1,2,4,3,4,3,2,3,3,2,3,Science / Technology,6.78
+21-23 years,Female,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,30Â60 minutes,2,1,3,3,2,3,1,2,2,4,2,2,2,2,2,3,3,4,4,Commerce / Management,8.14
+21-23 years,Male,Postgraduate (PG),Home with family,More than 6 hours,1Â2 hours,3,5,4,4,3,3,2,2,3,2,2,2,1,5,2,4,2,5,5,Commerce / Management,7.26
+21-23 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,1Â2 hours,3,3,3,3,2,4,2,3,4,2,3,2,3,3,4,2,3,4,2,Medical / Healthcare,7.85
+21-23 years,Female,Postgraduate (PG),Home with family,More than 6 hours,30Â60 minutes,2,2,2,2,2,2,1,3,4,3,3,3,3,4,3,3,3,2,4,Commerce / Management,7.17
+18-20 years,Male,Undergraduate (UG),Home with family,More than 6 hours,More than 2 hours,4,4,4,5,4,2,3,3,3,5,4,3,4,4,2,5,3,5,4,Science / Technology,5.9
+18-20 years,Female,Undergraduate (UG),Home with family,4Â6 hours,Less than 30 minutes,3,2,1,2,3,3,3,3,3,3,1,1,3,4,3,2,3,3,3,Science / Technology,7.07
+18-20 years,Female,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,3,1,1,1,5,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Science / Technology,6.33
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,3,3,4,2,3,4,4,3,4,2,4,4,4,2,2,3,4,4,3,Commerce / Management,7.09
+18-20 years,Male,Undergraduate (UG),Home with family,More than 6 hours,Less than 30 minutes,1,1,3,1,2,2,2,3,2,2,3,4,2,2,3,4,4,3,4,Science / Technology,7.12
+Masked (k<3),Masked (k<3),Masked (k<3),Masked (k<3),More than 6 hours,More than 2 hours,5,5,5,5,4,4,4,4,4,4,3,4,4,5,4,4,4,4,4,Masked (k<3),6.79
+21-23 years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,1Â2 hours,4,5,4,3,5,4,5,5,4,5,3,4,2,4,5,4,4,3,3,Medical / Healthcare,5.72
+18-20 years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,30Â60 minutes,3,3,3,4,1,3,2,2,2,4,2,2,2,2,2,2,2,2,5,Science / Technology,8.32
+21-23 years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,30Â60 minutes,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Arts / Design & Humanities,8.19
+24+ years,Male,Postgraduate (PG),Home with family,More than 6 hours,More than 2 hours,4,4,5,4,4,4,4,3,5,4,4,4,4,1,4,4,4,1,3,Science / Technology,5.33
+21-23 years,Male,Undergraduate (UG),Home with family,More than 6 hours,More than 2 hours,5,4,3,4,4,4,4,3,2,4,4,4,4,3,3,2,4,4,4,Science / Technology,6.26
+21-23 years,Male,Postgraduate (PG),Home with family,2Â4 hours,More than 2 hours,4,5,3,3,3,3,4,4,5,3,5,5,5,4,4,4,4,2,3,Commerce / Management,6.1
+21-23 years,Female,Postgraduate (PG),Home with family,2Â4 hours,1Â2 hours,4,4,4,5,4,4,5,4,4,3,4,4,4,5,4,4,5,4,4,Science / Technology,6.12
+21-23 years,Male,Postgraduate (PG),Home with family,4Â6 hours,More than 2 hours,5,4,5,4,5,5,4,2,4,3,3,4,3,4,3,4,3,2,4,Science / Technology,5.44
+21-23 years,Female,Undergraduate (UG),Home with family,4Â6 hours,30Â60 minutes,3,2,1,1,3,3,3,2,2,2,3,3,3,3,3,3,3,2,4,Science / Technology,7.66
+18-20 years,Male,Undergraduate (UG),Home with family,4Â6 hours,30Â60 minutes,3,4,2,5,4,5,3,4,3,5,4,4,3,3,4,4,4,3,5,Commerce / Management,5.24
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,3,5,4,5,5,4,5,5,5,1,3,4,5,1,5,1,5,1,5,Commerce / Management,6.03
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,3,4,2,4,4,3,2,1,3,4,4,2,3,3,3,3,3,5,5,Commerce / Management,7.98
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,1,1,1,1,3,3,1,1,3,1,1,1,1,1,2,2,1,1,1,Commerce / Management,7.8
+18-20 years,Female,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,Less than 30 minutes,3,3,3,2,1,4,4,1,1,5,2,4,1,4,3,1,3,1,4,Commerce / Management,6.87
+18-20 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,1,1,1,1,2,1,1,1,3,5,3,3,1,1,1,1,1,5,5,Commerce / Management,8.24
+18-20 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,30Â60 minutes,2,3,2,4,3,4,2,2,3,3,2,2,2,2,2,3,4,3,3,Commerce / Management,6.9
+18-20 years,Female,Undergraduate (UG),Home with family,4Â6 hours,1Â2 hours,3,3,3,3,3,4,4,3,3,3,2,3,2,2,3,3,4,2,4,Commerce / Management,6.48
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,1Â2 hours,3,3,3,5,4,5,5,2,3,2,4,3,3,4,4,4,2,4,2,Commerce / Management,5.83
+18-20 years,Female,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,30Â60 minutes,3,4,4,2,3,4,4,1,3,3,4,3,4,4,3,5,5,2,2,Commerce / Management,5.38
+18-20 years,Female,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),Less than 2 hours,Less than 30 minutes,1,1,2,1,4,4,2,1,4,4,3,1,3,1,1,1,2,4,5,Commerce / Management,8.39
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,1,1,1,1,1,1,2,1,1,3,2,1,3,1,3,2,2,3,2,Science / Technology,7.83
+18-20 years,Male,Postgraduate (PG),Home with family,2Â4 hours,30Â60 minutes,4,3,2,1,3,5,3,2,2,2,3,3,3,3,2,3,3,3,3,Science / Technology,7.72
+18-20 years,Female,Undergraduate (UG),Home with family,More than 6 hours,More than 2 hours,5,4,5,4,4,3,4,3,4,4,2,2,3,4,4,3,5,5,3,Commerce / Management,5.49
+21-23 years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,1Â2 hours,3,3,3,5,3,3,3,5,5,5,4,5,5,5,3,3,5,5,5,Science / Technology,5.67
+18-20 years,Female,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,1Â2 hours,3,4,3,4,3,2,3,3,4,3,1,3,1,2,5,4,5,2,2,Commerce / Management,7.43
+18-20 years,Male,Undergraduate (UG),Home with family,4Â6 hours,30Â60 minutes,2,1,1,1,2,2,2,2,2,4,3,2,2,2,2,2,4,4,4,Science / Technology,7.71
+18-20 years,Male,Undergraduate (UG),Home with family,4Â6 hours,1Â2 hours,4,4,1,2,3,3,4,1,4,4,4,4,2,5,2,2,5,1,4,Science / Technology,7.19
+18-20 years,Female,Undergraduate (UG),Home with family,4Â6 hours,More than 2 hours,5,5,4,4,3,2,2,2,3,3,3,4,3,4,4,3,4,4,4,Science / Technology,6.32
+18-20 years,Male,Undergraduate (UG),Home with family,4Â6 hours,1Â2 hours,3,4,4,5,3,4,4,4,3,2,4,3,3,3,4,3,5,5,4,Science / Technology,5.16
+21-23 years,Female,Postgraduate (PG),Home with family,2Â4 hours,30Â60 minutes,4,4,4,5,3,3,3,2,3,3,2,2,2,3,4,3,4,3,4,Science / Technology,7.17
+21-23 years,Female,Postgraduate (PG),Home with family,2Â4 hours,1Â2 hours,5,4,5,5,4,4,3,5,4,3,3,2,3,5,5,5,5,1,3,Science / Technology,5.9
+21-23 years,Male,Postgraduate (PG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,30Â60 minutes,3,4,4,3,2,3,1,4,4,2,5,2,4,3,1,1,4,5,4,Science / Technology,7.41
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,1Â2 hours,3,2,3,3,3,3,4,3,3,2,3,3,4,1,4,3,3,3,4,Commerce / Management,6.61
+18-20 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,More than 2 hours,4,5,5,5,3,5,5,3,3,2,3,1,2,5,2,3,5,1,1,Commerce / Management,5.27
+18-20 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,2,2,2,1,3,3,2,1,3,2,4,2,2,3,1,3,2,3,1,Science / Technology,7.31
+18-20 years,Male,Undergraduate (UG),Home with family,More than 6 hours,30Â60 minutes,3,3,2,2,4,4,4,3,4,1,2,4,4,1,1,3,1,5,3,Science / Technology,7.22
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,1,1,1,1,1,1,1,1,1,5,4,4,5,4,1,1,1,4,1,Commerce / Management,8.3
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,1Â2 hours,2,2,3,3,3,4,2,1,3,3,3,3,1,2,2,4,4,4,5,Science / Technology,7.24
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Science / Technology,6.83
+18-20 years,Male,Undergraduate (UG),Home with family,More than 6 hours,30Â60 minutes,3,3,4,3,3,3,2,1,3,3,5,3,3,3,3,3,1,5,5,Commerce / Management,7.19
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,1,1,1,1,1,5,3,3,5,4,4,1,5,4,3,1,4,1,4,Science / Technology,7.22
+18-20 years,Male,Undergraduate (UG),Home with family,4Â6 hours,1Â2 hours,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Science / Technology,6.81
+18-20 years,Male,Undergraduate (UG),Home with family,More than 6 hours,30Â60 minutes,3,3,4,4,4,4,4,3,2,2,2,4,4,4,2,4,4,2,3,Science / Technology,6.55
+18-20 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Science / Technology,8.39
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,3,3,3,3,2,4,2,2,3,3,3,3,2,2,1,3,3,3,4,Science / Technology,6.62
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,3,4,3,4,4,4,4,4,4,3,5,5,5,5,5,5,4,3,3,Science / Technology,6.06
+18-20 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Science / Technology,6.71
+18-20 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),4Â6 hours,Less than 30 minutes,4,3,4,4,5,4,5,2,4,2,3,2,2,4,4,2,3,2,5,Science / Technology,7.41
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,1Â2 hours,2,2,1,2,3,2,2,2,2,3,4,5,3,5,4,4,5,4,1,Science / Technology,7.56
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,1,1,1,1,3,3,1,1,1,3,5,5,5,1,1,1,1,3,1,Science / Technology,7.87
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,1,1,1,1,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,Science / Technology,7.49
+18-20 years,Male,Undergraduate (UG),Home with family,4Â6 hours,30Â60 minutes,3,3,4,1,2,3,5,3,4,2,3,1,3,4,5,4,5,2,3,Science / Technology,7.27
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,1Â2 hours,3,3,3,3,3,3,3,3,3,3,3,3,3,4,3,3,4,2,3,Science / Technology,7.43
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,Commerce / Management,8.96
+18-20 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,1Â2 hours,2,4,4,4,4,3,3,4,4,3,5,4,3,3,3,3,3,2,5,Science / Technology,5.7
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,3,3,3,3,4,4,4,4,4,4,3,3,3,4,4,4,3,3,3,Commerce / Management,5.5
+18-20 years,Female,Undergraduate (UG),Home with family,More than 6 hours,More than 2 hours,4,4,4,4,4,3,4,2,4,2,3,3,3,4,4,4,4,3,4,Science / Technology,5.44
+18-20 years,Male,Postgraduate (PG),Home with family,Less than 2 hours,Less than 30 minutes,1,2,1,1,2,1,1,2,4,4,2,2,1,1,2,2,1,3,5,Science / Technology,7.87
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,Science / Technology,8.17
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,1Â2 hours,3,3,3,3,2,3,3,3,3,3,3,3,3,3,2,2,3,3,3,Science / Technology,7.24
+Masked (k<3),Masked (k<3),Masked (k<3),Masked (k<3),More than 6 hours,30Â60 minutes,4,3,4,4,4,4,4,2,3,3,3,3,3,3,2,3,3,2,3,Masked (k<3),7.21
+21-23 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,2,3,1,2,4,4,3,4,4,5,3,4,5,3,4,4,3,3,4,Science / Technology,7.43
+21-23 years,Male,Undergraduate (UG),Home with family,4Â6 hours,1Â2 hours,3,3,3,3,3,4,3,3,4,4,5,3,4,3,3,4,3,4,4,Science / Technology,7.11
+18-20 years,Female,Undergraduate (UG),Home with family,More than 6 hours,1Â2 hours,4,4,3,3,4,4,3,1,3,3,3,3,1,3,3,4,4,5,5,Science / Technology,7.68
+18-20 years,Female,Undergraduate (UG),Home with family,Less than 2 hours,30Â60 minutes,4,4,3,3,3,3,3,1,1,4,2,2,3,3,2,2,3,3,3,Science / Technology,6.99
+21-23 years,Female,Undergraduate (UG),Home with family,4Â6 hours,30Â60 minutes,3,1,4,4,3,4,3,1,3,2,4,3,4,3,2,2,4,2,3,Science / Technology,8.19
+18-20 years,Male,Undergraduate (UG),Home with family,More than 6 hours,Less than 30 minutes,1,2,2,2,2,2,2,1,1,4,1,2,4,2,1,2,2,4,5,Science / Technology,8.45
+18-20 years,Male,Undergraduate (UG),Home with family,More than 6 hours,30Â60 minutes,1,3,3,2,4,3,5,2,4,3,4,5,4,4,3,5,4,3,3,Science / Technology,5.46
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,1Â2 hours,3,1,1,1,2,2,2,2,4,3,3,3,2,2,2,3,2,2,2,Science / Technology,6.67
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,3,4,4,3,2,2,2,3,3,3,1,2,2,5,3,2,4,4,4,Science / Technology,7.29
+21-23 years,Female,Postgraduate (PG),Home with family,4Â6 hours,30Â60 minutes,3,3,3,4,4,4,4,1,3,2,4,4,4,4,4,4,4,4,2,Commerce / Management,5.71
+18-20 years,Male,Undergraduate (UG),Home with family,4Â6 hours,1Â2 hours,2,4,2,1,3,3,2,4,3,2,4,2,5,2,3,2,4,3,3,Science / Technology,7.39
+18-20 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),2Â4 hours,30Â60 minutes,3,5,3,5,4,4,3,5,3,5,5,4,5,4,4,5,4,5,5,Science / Technology,5.99
+18-20 years,Female,Undergraduate (UG),Home with family,4Â6 hours,1Â2 hours,4,4,4,5,3,4,4,3,4,4,5,5,5,5,5,5,4,4,5,Commerce / Management,5.77
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,2,2,2,2,3,4,3,2,4,3,2,2,2,2,3,3,5,3,3,Science / Technology,6.76
+18-20 years,Male,Undergraduate (UG),Home with family,4Â6 hours,30Â60 minutes,1,1,1,2,1,2,1,1,1,1,3,1,2,2,1,2,2,2,2,Science / Technology,7.59
+18-20 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,2,1,2,1,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,Commerce / Management,5.62
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,Less than 30 minutes,3,2,3,3,2,2,2,2,2,4,2,2,3,3,2,2,1,5,5,Science / Technology,8.54
+18-20 years,Male,Undergraduate (UG),Home with family,4Â6 hours,More than 2 hours,4,1,4,5,4,5,2,1,1,3,3,1,2,5,3,2,3,5,4,Science / Technology,7.19
+18-20 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,30Â60 minutes,2,1,1,1,2,3,3,2,4,2,3,4,4,2,4,3,4,3,4,Science / Technology,6.6
+18-20 years,Male,Undergraduate (UG),Away from home (PG / Hostel / Rented accommodation),More than 6 hours,Less than 30 minutes,1,1,1,5,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,Science / Technology,5.87
+18-20 years,Female,Undergraduate (UG),Home with family,More than 6 hours,30Â60 minutes,3,2,3,2,3,3,3,2,4,2,3,2,2,4,3,2,3,2,4,Science / Technology,7.25
+18-20 years,Female,Undergraduate (UG),Home with family,2Â4 hours,1Â2 hours,4,4,4,4,3,4,4,3,4,5,4,4,4,4,4,4,3,4,4,Science / Technology,5.45
+18-20 years,Male,Undergraduate (UG),Home with family,More than 6 hours,More than 2 hours,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,Commerce / Management,5.86
+21-23 years,Male,Undergraduate (UG),Home with family,More than 6 hours,More than 2 hours,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,Commerce / Management,5.82
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,2,3,2,1,2,1,1,1,2,2,4,3,2,4,4,5,5,4,4,Commerce / Management,6.64
+18-20 years,Female,Undergraduate (UG),Home with family,Less than 2 hours,30Â60 minutes,3,3,4,4,3,2,2,4,3,3,3,2,2,3,3,4,5,2,3,Science / Technology,7.24
+18-20 years,Male,Undergraduate (UG),Home with family,Less than 2 hours,Less than 30 minutes,1,3,4,2,2,2,2,2,1,4,1,2,3,4,2,4,3,3,5,Science / Technology,7.32
+18-20 years,Male,Undergraduate (UG),Home with family,2Â4 hours,More than 2 hours,5,4,5,5,3,2,5,4,1,4,5,2,5,3,5,5,5,3,1,Science / Technology,6.23
+21-23 years,Female,Undergraduate (UG),Home with family,2Â4 hours,30Â60 minutes,4,3,4,2,4,3,2,3,3,2,5,3,3,3,2,3,3,4,3,Commerce / Management,7.52
+18-20 years,Female,Undergraduate (UG),Home with family,4Â6 hours,1Â2 hours,4,4,4,5,2,3,1,1,1,5,1,1,1,3,2,2,4,5,5,Science / Technology,7.65
+18-20 years,Male,Undergraduate (UG),Home with family,More than 6 hours,1Â2 hours,3,4,2,2,1,3,4,1,2,2,4,2,3,2,2,2,3,4,2,Science / Technology,6.72
+18-20 years,Female,Undergraduate (UG),Home with family,4Â6 hours,1Â2 hours,2,3,2,2,3,3,4,1,4,2,2,2,1,3,2,2,5,4,4,Commerce / Management,7.31
